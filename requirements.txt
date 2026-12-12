@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+gradio>=5,<6
